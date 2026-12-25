@@ -4,7 +4,7 @@ import React from 'react';
 const Home: React.FC = () => {
   return (
     <>
-      olá mundo
+      olá mundo2
     </>
   );
 }
