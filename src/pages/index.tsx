@@ -17,7 +17,7 @@ const ogImage = `${site.url}og.png`;
 const wall: ShotName[][] = [
   ['ead', 'whatfy', 'easycomm', 'areas', 'agentes'],
   ['areas', 'agentes', 'eadRelatorio', 'pdv', 'ead'],
-  ['whatfy', 'easycomm', 'agentes', 'ead', 'clipstudio'],
+  ['whatfy', 'easycomm', 'agentes', 'ead', 'pdv'],
 ];
 
 const person = {
@@ -113,7 +113,7 @@ const Home: React.FC = () => {
           <div className="wrap">
             <div className="section-head">
               <h2>Projetos em que trabalhei</h2>
-              <p>Do primeiro ao mais recente. As telas são capturas dos sistemas, com dados de exemplo; a do PDV é uma ilustração.</p>
+              <p>Do primeiro ao mais recente. As imagens vêm dos próprios sistemas, com dados de exemplo.</p>
             </div>
 
             <Timeline />

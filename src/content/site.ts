@@ -70,7 +70,7 @@ export const scenarios: Scenario[] = [
 
 export type Project = {
   id: string;
-  /** Sem imagem do sistema, o projeto aparece só com texto. */
+  /** Sem tela do sistema, o texto ocupa a largura toda. */
   shot?: ShotName;
   title: string;
   company?: string;
@@ -147,7 +147,6 @@ export const projects: Project[] = [
   },
   {
     id: 'clipstudio',
-    shot: 'clipstudio',
     title: 'ClipStudio',
     company: 'Inteleduc',
     start: '2026',
